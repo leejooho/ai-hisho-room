@@ -134,7 +134,7 @@ npm run deploy
 
 ### 配布物の確認と保守
 
-配布ファイルの SHA-256 は `67d8cf064ac62f8ea60f0d3e73b74d925b65e13f2df9112d22553d3f6742d402` です。展開前に Windows では `Get-FileHash .\starter.zip -Algorithm SHA256`、macOS では `shasum -a 256 starter.zip` で照合できます。異なる場合は実行を止め、同じ版のファイルを再取得してください。
+配布ファイルの SHA-256 は `17d1ec1d4bb4f61578520a7e60127cf60d850927a304db5f249c4f2370ea9723` です。展開前に Windows では `Get-FileHash .\starter.zip -Algorithm SHA256`、macOS では `shasum -a 256 starter.zip` で照合できます。異なる場合は実行を止め、同じ版のファイルを再取得してください。
 
 この ZIP に新規設置に必要なファイルをまとめました。更新時には設定の控えとデータのバックアップを別に取り、互換性と移行手順を確認してください。GitHub のソースだけでは本番の会話や添付を復元できません。
 
