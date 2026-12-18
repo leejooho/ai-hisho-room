@@ -47,7 +47,7 @@ When rain is forecast, reply to Dot’s original itinerary with `@Muse Keep the 
 
 ![A comparison of two headphone offers, including shipping](compare.en.webp)
 
-A listing at ¥7,800 with ¥800 shipping costs ¥8,600. A second assistant checking delivery fees can point out that the ¥8,200 offer with free shipping saves ¥400.
+Dot finds the same headphones for $78 at shop A and $82 at shop B. Muse checks shipping. Shop A charges $8, bringing the total to $86. Shop B ships for free, so **you save $4 at shop B**.
 
 [Try the shopping prompts](PROMPTS.en.md#compare)
 

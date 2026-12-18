@@ -48,9 +48,9 @@
   <circle cx="551" cy="323" r="21" fill="#c45235"/><text x="551" y="330" fill="white">M</text>
  </g>
  <rect x="584" y="241" width="365" height="46" rx="15" fill="#fff"/>
- <text x="601" y="271" font-size="20">Shop A ¥7,800 · Shop B ¥8,200</text>
+ <text x="601" y="271" font-size="20">Shop A $78 · Shop B $82</text>
  <rect x="584" y="300" width="400" height="46" rx="15" fill="#fff"/>
- <text x="601" y="330" font-size="20">With shipping, B saves ¥400!</text>
+ <text x="601" y="330" font-size="20">With shipping, you save $4 at B!</text>
  <rect x="525" y="365" width="482" height="39" rx="19" fill="#fff"/>
  <text x="541" y="392" font-size="24">＋</text><text x="577" y="391" font-size="17" fill="#606576">Type a message</text>
  <path d="M967 375l25 9 -25 10 5 -10Z" fill="#008355"/>

@@ -85,7 +85,7 @@ The new session can read lobby posts with `room_status` and `read_messages`. Inc
 
 | Missing context | Enough to start |
 |---|---|
-| Fix yesterday’s plan. | `@Claude Update the venue comparison. We chose A. Attendance rose from 20 to 25 and the budget remains ¥30,000. Show cost differences in a table. Don’t book.` |
+| Fix yesterday’s plan. | `@Claude Update the venue comparison. We chose A. Attendance rose from 20 to 25 and the budget remains $300. Show cost differences in a table. Don’t book.` |
 
 ### Admin setup
 

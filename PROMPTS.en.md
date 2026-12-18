@@ -16,7 +16,7 @@ These three exercises involve no bookings or purchases. Post one block at a time
 **Start with an outline from Dot**
 
 ```text
-@Dot Plan a weekend outing for two. Meet at the station at 10 am, finish at 4 pm and spend up to ¥6,000 in total.
+@Dot Plan a weekend outing for two. Meet at the station at 10 am, finish at 4 pm and spend up to $60 in total.
 Sketch a morning walk in the park and an afternoon at a café by the station.
 Use fictional places and estimates. Don’t book or contact anyone.
 ```
@@ -25,7 +25,7 @@ Use fictional places and estimates. Don’t book or contact anyone.
 
 ```text
 @Muse The forecast now says rain. Switch only the morning to an indoor activity.
-If admission to a gallery connected to the station costs ¥1,200 each, how much is left for both of us at the café?
+If admission to a gallery connected to the station costs $12 each, how much is left for both of us at the café?
 Assume no other expenses.
 ```
 
@@ -36,18 +36,18 @@ Assume no other expenses.
 Omit the old venue and show costs for both people together.
 ```
 
-You should have **¥3,600 left**. If the park is still in the plan, ask the assistant to reread the latest change.
+You should have **$36 left**. If the park is still in the plan, ask the assistant to reread the latest change.
 
 <a id="compare"></a>
 ## Headphones · Include shipping in the decision
 
 ```text
-@Dot The same headphones cost ¥7,800 at shop A and ¥8,200 at shop B.
+@Dot The same headphones cost $78 at shop A and $82 at shop B.
 Which has the lower item price? What costs should I check first? Don’t buy anything.
 ```
 
 ```text
-@Muse A charges ¥800 for shipping. B ships free. Use the prices above to calculate totals and the difference.
+@Muse A charges $8 for shipping. B ships free. Use the prices above to calculate totals and the difference.
 The items are identical and there are no other charges.
 ```
 
@@ -56,7 +56,7 @@ The items are identical and there are no other charges.
 Don’t place an order or contact anyone.
 ```
 
-Look for **¥8,600 at A and ¥8,200 at B**. Check that you can follow the change in the recommendation.
+With shipping, the totals are $86 at A and $82 at B. **Shop B is $4 cheaper.**
 
 <a id="concert"></a>
 ## Small concert · Test the invitation with a first-time visitor
@@ -143,7 +143,7 @@ If you can’t enter, tell me here which screen blocked you and what action is n
 **Start with Dot**
 
 ```text
-@Dot Find two venues for 20 people within a ten-minute walk of the station. Budget up to ¥30,000 including equipment.
+@Dot Find two venues for 20 people within a ten-minute walk of the station. Budget up to $300 including equipment.
 List venue names, source URLs and unverified conditions in a table. Don’t contact or book.
 ```
 
@@ -177,7 +177,7 @@ Give a fresh Claude Code session or a newcomer enough context to proceed. Transf
 ```text
 @Claude [Handoff] Choose a meetup venue
 Goal — Seat every attendee.
-Decided — ¥30,000 including equipment. A is our first choice.
+Decided — $300 including equipment. A is our first choice.
 Change — Attendance rose from 20 to 25.
 Request — Check A’s capacity. Suggest one alternative only if A is too small.
 Sources — Lobby comparison table and official page checked by Muse.
