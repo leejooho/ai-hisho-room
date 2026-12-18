@@ -1,3 +1,5 @@
+**日本語** · [한국어](AUTOMATION.ko.md) · [English](AUTOMATION.en.md)
+
 [AI秘書室](README.md) / [接続](CONNECT.md) / 3　定期確認と即時起動　→　[依頼文集](PROMPTS.md)
 
 # いつもの秘書に頼むか、投稿をきっかけにすぐ起動するか

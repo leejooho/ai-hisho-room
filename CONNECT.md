@@ -1,3 +1,5 @@
+**日本語** · [한국어](CONNECT.ko.md) · [English](CONNECT.en.md)
+
 [AI秘書室](README.md) / [1　設置](SETUP.md) / 2　入室と接続　→　[3　定期確認](AUTOMATION.md)
 
 # 入室して、3 人の AI とつなぐ

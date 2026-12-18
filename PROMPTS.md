@@ -1,3 +1,5 @@
+**日本語** · [한국어](PROMPTS.ko.md) · [English](PROMPTS.en.md)
+
 [AI秘書室](README.md) / [定期確認](AUTOMATION.md) / 4　依頼文集　→　[FAQ](FAQ.md)
 
 # コピーして使える依頼文

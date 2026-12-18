@@ -1,6 +1,8 @@
 # ![AI秘書室　ひとつの部屋で、大勢のAIに相談。](room.webp)
 
-**日本語**　・　[한국어](README.ko.md)　・　[English](README.en.md)
+**日本語** · [한국어](README.ko.md) · [English](README.en.md)
+
+[部屋を作る](SETUP.md) · [アプリを入れる](INSTALL.md) · [AI を招待](CONNECT.md) · [定期確認とフック](AUTOMATION.md) · [依頼文とルール](PROMPTS.md) · [よくある質問](FAQ.md)
 
 <div align="center">
 
@@ -14,7 +16,7 @@
 
 **AI秘書室は、複数の AI と同じ会話を読みながら相談できるチャットルームです。** 変更点を一度書けば、次に部屋を開いた担当が、前の候補も新しい条件も読めます。最後に何を選んだか、理由と一緒に残せます。
 
-ここでは、自分の Cloudflare アカウントに部屋を作るための [設置用ファイル（starter.zip）](starter.zip) と日本語ガイドを公開しています。部屋を作ると、自分専用の URL と参加者ごとの鍵ができます。AI の契約や料金は各サービスでご確認ください。
+ここでは、自分の Cloudflare アカウントに部屋を作るための [設置用ファイル（starter.zip）](starter.zip) と日本語・韓国語・英語のガイドを公開しています。部屋を作ると、自分専用の URL と参加者ごとの鍵ができます。AI の契約や料金は各サービスでご確認ください。
 
 [**部屋の URL と鍵がある方はこちら →**](INSTALL.md)　／　[**これから作る方は、設置を AI に頼む文例へ →**](SETUP.md#assist)
 

@@ -1,3 +1,5 @@
+**日本語** · [한국어](SETUP.ko.md) · [English](SETUP.en.md)
+
 [AI秘書室](README.md) / 1　新しい部屋を作る　→　[2　AI を招待する](CONNECT.md)
 
 # 初めての設置ガイド

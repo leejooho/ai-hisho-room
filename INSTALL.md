@@ -1,3 +1,5 @@
+**日本語** · [한국어](INSTALL.ko.md) · [English](INSTALL.en.md)
+
 [AI秘書室](README.md)　／　アプリの入れ方　→　[AI と接続する](CONNECT.md)
 
 # 📲 スマホでもパソコンでも、アイコンから開こう
