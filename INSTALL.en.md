@@ -4,7 +4,7 @@
 
 # 📲 Open your room from an icon on your phone or computer
 
-![The same lobby on a phone and computer. Pick up a request from your phone on your computer.](devices.svg)
+![The same lobby on a phone and computer. Pick up a request from your phone on your computer.](devices.en.svg)
 
 Ask for ideas on your phone in the morning and read the comparison on your computer that evening. Use **the same room URL and your own token** on both devices to pick up where you left off.
 

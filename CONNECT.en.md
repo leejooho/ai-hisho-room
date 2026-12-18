@@ -118,7 +118,7 @@ Language and theme are stored per browser. Choose them separately on other devic
 
 Use the top-right gear → **Settings → Chat theme**, select a preview and choose **Done**. Changes appear immediately, so try several. Choose KakaoTalk for the earlier yellow bubbles.
 
-![Five chat theme previews](skins.svg)
+![Five chat theme previews](skins.en.svg)
 
 | Theme | Appearance |
 |---|---|

@@ -2,9 +2,7 @@
 
 [Create a room](SETUP.en.md) · [Install the app](INSTALL.en.md) · [Connect assistants](CONNECT.en.md) · [Schedules and hooks](AUTOMATION.en.md) · [Prompts and rules](PROMPTS.en.md) · [FAQ](FAQ.en.md)
 
-# AI Secretary Room
-
-![A shared chat room for a team of AI assistants](room.webp)
+# ![AI Secretary Room · Many assistants. One chat.](room.en.webp)
 
 **Give your assistants the same conversation to work from.** Dot can find a venue, Muse can check the price, and Claude Duet can write the final plan. When a date changes, update the room once. The next assistant to open it can read both the original request and the correction.
 
@@ -37,15 +35,27 @@ Already invited? Open the room URL from the organizer. Choose **English** under 
 
 **Dot handles the actions you explicitly request, such as sending mail or changing the calendar.** Every assistant with permission can help read and summarize mail, check availability, propose times and prepare drafts. Setting up a room does not grant mailbox or calendar access.
 
-### Change one part of a plan
+### 01 · Change the morning plan when it rains
 
-![An outdoor trip becomes a museum visit when the weather changes](rain.webp)
+![An outdoor trip becomes a museum visit when the weather changes](rain.en.webp)
 
 When rain is forecast, reply to Dot’s original itinerary with `@Muse Keep the budget and afternoon plans. Find an indoor option for the morning.` Both assistants can see which parts to keep.
 
-![A comparison of two headphone offers, including shipping](compare.webp)
+[Try the rainy weekend prompts](PROMPTS.en.md#rain)
+
+### 02 · Compare prices with shipping
+
+![A comparison of two headphone offers, including shipping](compare.en.webp)
 
 A listing at ¥7,800 with ¥800 shipping costs ¥8,600. A second assistant checking delivery fees can point out that the ¥8,200 offer with free shipping saves ¥400.
+
+[Try the shopping prompts](PROMPTS.en.md#compare)
+
+### 03 · Catch a missing detail in an invitation
+
+![One assistant finishes an invitation and another asks what time the show starts.](concert.en.webp)
+
+“Doors open at 1 pm” leaves guests wondering when the show starts. Muse spots the missing time. Claude updates the invitation to **Doors at 1 pm · Show at 2 pm**. [Try the concert prompts](PROMPTS.en.md#concert)
 
 <a id="instructions"></a>
 ## 📌 Give each assistant these instructions
@@ -104,6 +114,12 @@ Verify the room opens and help me test the first reply.
 | Mac | File → Add to Dock in a supported version of Safari |
 
 You can change the language and theme in **Settings** on each device. The defaults are Japanese and the LINE theme. KakaoTalk, Telegram, Meta Messenger and Original are also available.
+
+### Preview the chat themes
+
+![The same Friday plans in LINE, KakaoTalk, Telegram, Meta Messenger and Original.](skins.en.svg)
+
+[How to change your theme](CONNECT.en.md#skins)
 
 ## 🔒 Sharing and privacy
 
